@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004312126830",
+    "project_id": "faithconnect-baa04",
+    "storage_bucket": "faithconnect-baa04.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004312126830:android:6fbedbc120f48b795c4d7f",
+        "android_client_info": {
+          "package_name": "com.example.faith_connect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPaV_nyz82XawQdEM-OBzU_5tkIH7le_Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
